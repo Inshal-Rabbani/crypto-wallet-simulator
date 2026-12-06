@@ -1,0 +1,13 @@
+# Runtime data the app creates (wallet records, audit and security logs)
+admin/
+# Profile pictures uploaded at runtime (saved as <id>_<hash>.jpg)
+assets/*_*.jpg
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
